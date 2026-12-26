@@ -614,5 +614,50 @@
       "added": "2026-12-25"
     },
     "reason": "Confirmar a mecânica e o objetivo"
+  },
+  {
+    "id": "51059852",
+    "author": "songslee",
+    "game": {
+      "title": "MAN UP",
+      "play_url": "https://manup20.men/",
+      "source_url": "https://news.ycombinator.com/item?id=51059852",
+      "description": "One spark. Four relentless hazards. 20 seconds is only the entry ticket — overtime decides the ranking.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-26"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51060807",
+    "author": "incontext",
+    "game": {
+      "title": "KidPrompt",
+      "play_url": "https://kidprompt.ai/",
+      "source_url": "https://news.ycombinator.com/item?id=51060807",
+      "description": "Kids describe a game or app in their own words, KidPrompt builds it, and a grown-up helps share it with family and friends.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-26"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51060821",
+    "author": "rlv04343",
+    "game": {
+      "title": "Otomo",
+      "play_url": "https://www.ionstage.org/otomo/",
+      "source_url": "https://news.ycombinator.com/item?id=51060821",
+      "description": "A cooperative music game for the browser. Play a song together, each on your own part, with eight buttons.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-26"
+    },
+    "reason": "Confirmar acesso gratuito"
   }
 ]
