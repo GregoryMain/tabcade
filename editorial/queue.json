@@ -659,5 +659,82 @@
       "added": "2026-12-26"
     },
     "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51067391",
+    "author": "andoowhy",
+    "game": {
+      "title": "PolymerVCS",
+      "play_url": "https://polymervcs.com/",
+      "source_url": "https://news.ycombinator.com/item?id=51067391",
+      "description": "PolymerVCS – A from-the-ground-up VCS designed for game dev",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-27"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51067716",
+    "author": "milespember",
+    "game": {
+      "title": "Hill Raisers SF",
+      "play_url": "https://hillraisers.milespember.com/",
+      "source_url": "https://news.ycombinator.com/item?id=51067716",
+      "description": "Hill Raisers, an open-world dirt bike game set in San Francisco",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-27"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51068497",
+    "author": "ricklamers",
+    "game": {
+      "title": "StartScreen",
+      "play_url": "https://startscreen.gg/",
+      "source_url": "https://news.ycombinator.com/item?id=51068497",
+      "description": "Play and share browser games, interactive apps and 3D worlds on StartScreen.",
+      "genre": "other",
+      "ai": true,
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-27"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51073713",
+    "author": "coziestSoup",
+    "game": {
+      "title": "Chess in the Park",
+      "play_url": "https://chess-in-the-park.crisp-rain-5916.chatgpt.site",
+      "source_url": "https://news.ycombinator.com/item?id=51073713",
+      "description": "Challenge five park regulars to pixel-art chess. Play timed or untimed matches with optional Stockfish suggestions.",
+      "genre": "strategy",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-27"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51075022",
+    "author": "ericdjav",
+    "game": {
+      "title": "Product Hunt for vibe-coded games",
+      "play_url": "https://gamehunt.lol/",
+      "source_url": "https://news.ycombinator.com/item?id=51075022",
+      "description": "Play the best games made with AI, free in your browser. Vote for your favorite, help pick the #1, and add your own game in 10 seconds.",
+      "genre": "other",
+      "ai": true,
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-27"
+    },
+    "reason": "Confirmar a mecânica e o objetivo"
   }
 ]
