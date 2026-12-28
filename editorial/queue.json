@@ -736,5 +736,140 @@
       "added": "2026-12-27"
     },
     "reason": "Confirmar a mecânica e o objetivo"
+  },
+  {
+    "id": "51077121",
+    "author": "trwhite",
+    "game": {
+      "title": "The Cabin",
+      "play_url": "https://notoriousbfg.com/the-cabin/",
+      "source_url": "https://news.ycombinator.com/item?id=51077121",
+      "description": "The Cabin, a 3D puzzle game",
+      "genre": "puzzle",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-28"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51080528",
+    "author": "YuwooCaseGrid",
+    "game": {
+      "title": "McKinsey Solve Practice",
+      "play_url": "https://trycasegrid.com/",
+      "source_url": "https://news.ycombinator.com/item?id=51080528",
+      "description": "Timed Redrock Study, Sea Wolf and Sustainable Futures Lab simulations with Product + Process scoring. One free round of every game, $49 pass.",
+      "genre": "simulation",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-28"
+    },
+    "reason": "Confirmar se roda no navegador"
+  },
+  {
+    "id": "51082589",
+    "author": "OccamsMirror",
+    "game": {
+      "title": "Game Map",
+      "play_url": "https://playgroundwars.com.au/game",
+      "source_url": "https://news.ycombinator.com/item?id=51082589",
+      "description": "Playground Wars is the team game you play at real playgrounds. Visit a playground, take a photo and win it for your team. Get the free app for iPhone and Android.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-28"
+    },
+    "reason": "Confirmar se roda no navegador"
+  },
+  {
+    "id": "51083565",
+    "author": "noroishere",
+    "game": {
+      "title": "ToTheCent",
+      "play_url": "https://tothecent.io",
+      "source_url": "https://news.ycombinator.com/item?id=51083565",
+      "description": "From $0.22 potatoes to $45M jets. Guess 10 real prices to the exact cent — one free daily receipt, no sign-up.",
+      "genre": "puzzle",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-28"
+    },
+    "reason": "Confirmar se roda no navegador"
+  },
+  {
+    "id": "51085215",
+    "author": "altras",
+    "game": {
+      "title": "Ember",
+      "play_url": "https://xmas2026.camplight.net/ember/",
+      "source_url": "https://news.ycombinator.com/item?id=51085215",
+      "description": "You are the flame. Everyone who opens the link shares one fire. Play in the browser, no account needed.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-28"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51085608",
+    "author": "aapte",
+    "game": {
+      "title": "Snapser Studio",
+      "play_url": "https://snapserstudio.com",
+      "source_url": "https://news.ycombinator.com/item?id=51085608",
+      "description": "A free app for making games with AI agents. Your team designs, builds, tests and publishes — you make the calls.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-28"
+    },
+    "reason": "Confirmar se roda no navegador"
+  },
+  {
+    "id": "51087095",
+    "author": "ptupi",
+    "game": {
+      "title": "Agapp",
+      "play_url": "https://agapp.dev",
+      "source_url": "https://news.ycombinator.com/item?id=51087095",
+      "description": "Try ideas. Build mechanics. Make it playable. A free Godot workspace for your Codex agents. In development.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-28"
+    },
+    "reason": "Confirmar se roda no navegador"
+  },
+  {
+    "id": "51089252",
+    "author": "SunshineTheCat",
+    "game": {
+      "title": "I turned my website into a 3D adventure game",
+      "play_url": "https://www.thomasmcgee.co",
+      "source_url": "https://news.ycombinator.com/item?id=51089252",
+      "description": "Thomas McGee is a designer and developer in Boise, Idaho. He helps teams design and build custom websites, web apps, and internal tools.",
+      "genre": "adventure",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-28"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51090380",
+    "author": "michaeljferro",
+    "game": {
+      "title": "Billion",
+      "play_url": "https://playbillion.io/",
+      "source_url": "https://news.ycombinator.com/item?id=51090380",
+      "description": "What correct answer will very few people give? Seven questions a day. The rarer your answer, the more you raise.",
+      "genre": "puzzle",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-28"
+    },
+    "reason": "Confirmar acesso gratuito"
   }
 ]
