@@ -871,5 +871,110 @@
       "added": "2026-12-28"
     },
     "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51094059",
+    "author": "maratmingazov",
+    "game": {
+      "title": "Life",
+      "play_url": "https://maratmingazov.github.io/conway-village/",
+      "source_url": "https://news.ycombinator.com/item?id=51094059",
+      "description": "A quiet island that lives by itself. Inspired by Conway’s Game of Life.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-29"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51095137",
+    "author": "elaineewu",
+    "game": {
+      "title": "Yesn't",
+      "play_url": "https://yesnt.org/",
+      "source_url": "https://news.ycombinator.com/item?id=51095137",
+      "description": "The shopkeeper has a secret rule about words. Can you crack it?",
+      "genre": "puzzle",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-29"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51096386",
+    "author": "Hugues99",
+    "game": {
+      "title": "Scamlings",
+      "play_url": "https://scamlings.com/en",
+      "source_url": "https://news.ycombinator.com/item?id=51096386",
+      "description": "Can you convince Bruno to send you his BrunoCoins? A free game in five levels, against an AI, to learn how to recognize scams.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-29"
+    },
+    "reason": "Confirmar se roda no navegador"
+  },
+  {
+    "id": "51097685",
+    "author": "lharrison1313",
+    "game": {
+      "title": "Samizdat",
+      "play_url": "https://stomatopoda-arcade.github.io/samizdat/",
+      "source_url": "https://news.ycombinator.com/item?id=51097685",
+      "description": "A quick look at Samizdat, a two-player dueling card game played with standard playing cards.",
+      "genre": "card",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-29"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51099446",
+    "author": "mr_windfrog",
+    "game": {
+      "title": "3D Matching Game Online",
+      "play_url": "https://grabthegoose.com/",
+      "source_url": "https://news.ycombinator.com/item?id=51099446",
+      "description": "Play a free 3D matching game online. Tap three of the same object, empty a pile of 18 to 108 things and catch the goose under it. New pile every day.",
+      "genre": "other",
+      "ads": true,
+      "purchases": "unknown",
+      "added": "2026-12-29"
+    },
+    "reason": "Confirmar se roda no navegador"
+  },
+  {
+    "id": "51104943",
+    "author": "bhavye_29",
+    "game": {
+      "title": "Last Plug",
+      "play_url": "https://bhavye2003developer.github.io/Last-Plug/",
+      "source_url": "https://news.ycombinator.com/item?id=51104943",
+      "description": "One lamp. A sister upstairs. Something that comes closer when the cord runs out. A first-person horror game with two endings.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-29"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51105807",
+    "author": "ChaosOp",
+    "game": {
+      "title": "Play Gaming Couch",
+      "play_url": "https://play.gamingcouch.com",
+      "source_url": "https://news.ycombinator.com/item?id=51105807",
+      "description": "Play Gaming Couch by joining or hosting a party! To join, all you need is a phone.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-29"
+    },
+    "reason": "Confirmar acesso gratuito"
   }
 ]
