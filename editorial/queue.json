@@ -976,5 +976,80 @@
       "added": "2026-12-29"
     },
     "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51107279",
+    "author": "Nathanadian",
+    "game": {
+      "title": "Tilted Pint",
+      "play_url": "https://tiltedpint.com/",
+      "source_url": "https://news.ycombinator.com/item?id=51107279",
+      "description": "Tilt the bar to guide the metal ball past trap holes and clear all 3 rounds. New boards every day.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-30"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51108661",
+    "author": "brianf0",
+    "game": {
+      "title": "ChaOS",
+      "play_url": "https://brian.nyc",
+      "source_url": "https://news.ycombinator.com/item?id=51108661",
+      "description": "Games and experiments by Brian Fernandez.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-30"
+    },
+    "reason": "Possível aplicativo, ferramenta, hardware ou artigo"
+  },
+  {
+    "id": "51116391",
+    "author": "rohandey",
+    "game": {
+      "title": "Today's Word Puzzles",
+      "play_url": "https://www.indextring.com/word-games/today",
+      "source_url": "https://news.ycombinator.com/item?id=51116391",
+      "description": "Five new word puzzles every day, the same for everyone: Word Knot, Word Lock, Word Mint, Swaptter and Word Scan. Keep a streak and share your results. Free, no sign-up.",
+      "genre": "puzzle",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-30"
+    },
+    "reason": "Confirmar se roda no navegador"
+  },
+  {
+    "id": "51118283",
+    "author": "wobblstudio",
+    "game": {
+      "title": "MochiTone",
+      "play_url": "https://wobbl.studio/mochitone/",
+      "source_url": "https://news.ycombinator.com/item?id=51118283",
+      "description": "Free, open source 8 bit sound effect and music loop maker. Make coin, laser and jump sounds, save WAV files. Windows, macOS, Linux, Android and web.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-30"
+    },
+    "reason": "Confirmar se roda no navegador"
+  },
+  {
+    "id": "51119452",
+    "author": "vikmex",
+    "game": {
+      "title": "Time Cuckoo",
+      "play_url": "https://timecuckoo.com/en-us",
+      "source_url": "https://news.ycombinator.com/item?id=51119452",
+      "description": "Before or after? Place events on the timeline and challenge your friends on film, history, music, gadgets, sports and science. No app needed.",
+      "genre": "sports",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-30"
+    },
+    "reason": "Confirmar acesso gratuito"
   }
 ]
