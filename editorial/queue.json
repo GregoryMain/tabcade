@@ -1051,5 +1051,155 @@
       "added": "2026-12-30"
     },
     "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51121456",
+    "author": "nickandbro",
+    "game": {
+      "title": "I made a RTS game using Opus 5.6",
+      "play_url": "https://rtsonline.io/",
+      "source_url": "https://news.ycombinator.com/item?id=51121456",
+      "description": "Build a base and battle with friends in your browser. Coordinate by text or team voice chat.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-31"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51121611",
+    "author": "ripah",
+    "game": {
+      "title": "Firehold",
+      "play_url": "https://windingkeygames.com/",
+      "source_url": "https://news.ycombinator.com/item?id=51121611",
+      "description": "The fire spreads every turn. Place firebreaks to stop it and save as many houses as you can.",
+      "genre": "puzzle",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-31"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51124058",
+    "author": "SMNomanS",
+    "game": {
+      "title": "Statecraft",
+      "play_url": "https://statecraft.world/",
+      "source_url": "https://news.ycombinator.com/item?id=51124058",
+      "description": "An online strategy game world built and run by players.",
+      "genre": "strategy",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-31"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51124856",
+    "author": "sddzlsc",
+    "game": {
+      "title": "FlickToy",
+      "play_url": "https://flicktoy.com",
+      "source_url": "https://news.ycombinator.com/item?id=51124856",
+      "description": "Swipe through free instant-play browser mini-games—Reaction Time Test, CPS Click Speed Test, arcade & brain games—and remix any game in one sentence with AI. Zero download.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-31"
+    },
+    "reason": "Confirmar a mecânica e o objetivo"
+  },
+  {
+    "id": "51126161",
+    "author": "daluan217",
+    "game": {
+      "title": "Benchmarking Frontier LLMs over Time Using Logic Games",
+      "play_url": "https://wordspies.com/research.html",
+      "source_url": "https://news.ycombinator.com/item?id=51126161",
+      "description": "Four new models each played 20 games against an older version. Three of the four made a wrong guess on fewer of their turns.",
+      "genre": "puzzle",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-31"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51128569",
+    "author": "wasteofserver",
+    "game": {
+      "title": "Xmas Spaceport",
+      "play_url": "https://xmasgame.wasteofserver.com/",
+      "source_url": "https://news.ycombinator.com/item?id=51128569",
+      "description": "A holiday puzzle adventure.",
+      "genre": "puzzle",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-31"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51129232",
+    "author": "Lokalpod",
+    "game": {
+      "title": "Me Hungry!",
+      "play_url": "https://mehungry.com",
+      "source_url": "https://news.ycombinator.com/item?id=51129232",
+      "description": "Merge ingredients and feed the monster. Can you finish today’s dish?",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-31"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51130971",
+    "author": "allanwebdrup",
+    "game": {
+      "title": "Snakekick",
+      "play_url": "https://snakekick.com/",
+      "source_url": "https://news.ycombinator.com/item?id=51130971",
+      "description": "Snakes that play football in neon. Three against three, first to ten goals. Free, in your browser.",
+      "genre": "sports",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-31"
+    },
+    "reason": "Confirmar a mecânica e o objetivo"
+  },
+  {
+    "id": "51133719",
+    "author": "syx",
+    "game": {
+      "title": "XBill",
+      "play_url": "https://simone.computer/xbill/",
+      "source_url": "https://news.ycombinator.com/item?id=51133719",
+      "description": "XBill 2.1 game ported to WebAssembly",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-31"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51134559",
+    "author": "Ekimerton",
+    "game": {
+      "title": "Percentimate by inboxed.fun",
+      "play_url": "https://inboxed.fun",
+      "source_url": "https://news.ycombinator.com/item?id=51134559",
+      "description": "Estimate the daily percentage, answer a crowdsourced survey question, and compete on your leaderboard — all inside your inbox.",
+      "genre": "puzzle",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2026-12-31"
+    },
+    "reason": "Confirmar acesso gratuito"
   }
 ]
