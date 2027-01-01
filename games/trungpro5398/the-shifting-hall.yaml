@@ -1,0 +1,13 @@
+title: "Died Here: The Shifting Hall"
+play_url: https://diedhere-ak6.pages.dev/play
+page_url: https://diedhere-ak6.pages.dev/daily
+description: "Your ghost repeats your last jump, but the gap has moved. Escape three halls, chase all three stars on the daily course or pass the controls to a friend and compare runs."
+genre: platformer
+tags: [daily, timing, ghost, pass-and-play, precision-platformer]
+multiplayer: local
+ai: true
+ads: false
+purchases: false
+needs: ""
+cover: the-shifting-hall.jpg
+added: 2026-12-28
