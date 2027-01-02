@@ -1201,5 +1201,35 @@
       "added": "2026-12-31"
     },
     "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51139315",
+    "author": "yorkie",
+    "game": {
+      "title": "Code Clash",
+      "play_url": "https://tesserula.github.io/code-clash/?lang=en",
+      "source_url": "https://news.ycombinator.com/item?id=51139315",
+      "description": "Pick one of 24 programming languages and fight in five pixel-art arenas. 代码擂台，24 位编程语言斗士，五座像素擂台。",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2027-01-01"
+    },
+    "reason": "Confirmar acesso gratuito"
+  },
+  {
+    "id": "51144177",
+    "author": "sudmishra",
+    "game": {
+      "title": "Airmill makes your cardio fly by",
+      "play_url": "https://airmill.fit/",
+      "source_url": "https://news.ycombinator.com/item?id=51144177",
+      "description": "Turn a boring treadmill session into a flight. Airmill is a calm game you play with your heart rate, with Apple Watch, a Wear OS watch, earbuds that read it or a Bluetooth wearable.",
+      "genre": "other",
+      "ads": "unknown",
+      "purchases": "unknown",
+      "added": "2027-01-01"
+    },
+    "reason": "Confirmar acesso gratuito"
   }
 ]
